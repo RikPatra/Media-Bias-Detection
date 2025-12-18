@@ -1,0 +1,15 @@
+News Media Bias Identification Primary Objectives
+	- Dataset Generation with Bias Classes
+	- Coarse to Fine-Grained Classification using RL
+	- Evolution from Sentence-level to Document-level Bias Detection
+	- Evolution from English to Multilingual Bias Detection
+
+Approach Overview 
+	- Pre-Training domain-specific base models (news-Roberta, media-Roberta) using unlabeled data (Masked Language Modeling)
+		- Domain-Adaptive Pre-Training
+		- Task-Adaptive Pre-Training (Binary Classification in Biased/Unbiased categories)
+	- Reinforcement Learning for Multiclass Classification into Bias Categories (Cognitive, Fake News, Gender, Hate Speech, Linguistic, Political, Racias, Text-Level)
+		- Reward Model Heuristics
+			- Metric for Bias-Detection Correctness Score
+			- Metric for Category Confidence Score
+	- Evaluation
